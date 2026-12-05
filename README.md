@@ -1,5 +1,3 @@
-# Customer-Cohort-Analysis-Power-BI
-
 # Customer Cohort Analysis (Power BI)
 
 This Power BI project analyzes customer acquisition, retention, and churn behavior over a 25-month period (December 2009 – December 2011)[cite: 1, 2, 3].
@@ -10,11 +8,12 @@ This Power BI project analyzes customer acquisition, retention, and churn behavi
 * **Timeframe:** Dec 2009 – Dec 2011 (Months 0–24)[cite: 1, 2, 3]
 
 ## 📁 Report Pages
-1. **Overview (`Page 1`):** High-level KPI card for total orders alongside monthly and daily breakdowns of active vs. new customers[cite: 1].
+1. **Overview:** High-level KPI card for total orders alongside monthly and daily breakdowns of active vs. new customers[cite: 1].
 2. **Cohort Performance:** Heatmap matrix showing the exact count of returning customers per monthly acquisition cohort across subsequent months[cite: 2].
 3. **Retention:** Percentage-based cohort matrix tracking customer retention rates from Month 0 (100%) through Month 24[cite: 3].
-4. **Churned (`Churned` & `Page 2`):** Two cohort matrices displaying both the raw number of lost customers and the cumulative churn percentage per cohort[cite: 4, 5].
-5. **Churn Trend (`Page 3`):** Line chart illustrating the overall churn rate progression by months since the first transaction[cite: 6].
+4. **Churned:** Cohort matrix displaying the raw number of lost customers per acquisition cohort over time[cite: 4].
+5. **Churned %:** Cohort matrix showing the cumulative churn percentage per cohort across Months 0–24[cite: 5].
+6. **Churned Rate Trend:** Line chart illustrating the overall churn rate progression by months since the first transaction[cite: 6].
 
 ## 💡 Key Insights
 * **First-Month Drop-Off:** Across all cohorts, average retention drops to **23%** in Month 1 (an average **77% churn rate**)[cite: 3, 5].
@@ -29,4 +28,4 @@ This Power BI project analyzes customer acquisition, retention, and churn behavi
 ## 🚀 How to Use
 1. Download the `.pbix` file from this repository.
 2. Open it using **Power BI Desktop**.
-3. Navigate through the bottom tabs to explore raw counts, retention percentages, and churn trends.
+3. Navigate through the bottom tabs to explore overview metrics, cohort counts, retention percentages, and churn trends.
