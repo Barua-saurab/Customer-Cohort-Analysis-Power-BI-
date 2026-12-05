@@ -9,11 +9,13 @@ This Power BI project analyzes customer acquisition, retention, and churn behavi
 
 ## 📁 Report Pages
 1. **Overview:** High-level KPI card for total orders alongside monthly and daily breakdowns of active vs. new customers.
-2. **Cohort Performance:** Heatmap matrix showing the exact count of returning customers per monthly acquisition cohort across subsequent months.
-3. **Retention:** Percentage-based cohort matrix tracking customer retention rates from Month 0 (100%) through Month 24.
-4. **Churned:** Cohort matrix displaying the raw number of lost customers per acquisition cohort over time.
-5. **Churned %:** Cohort matrix showing the cumulative churn percentage per cohort across Months 0–24.
-6. **Churned Rate Trend:** Line chart illustrating the overall churn rate progression by months since the first transaction.
+   <img width="1573" height="960" alt="image" src="https://github.com/user-attachments/assets/082f46cb-675d-4b2f-ad6a-46165be84c9c" />
+
+3. **Cohort Performance:** Heatmap matrix showing the exact count of returning customers per monthly acquisition cohort across subsequent months.
+4. **Retention:** Percentage-based cohort matrix tracking customer retention rates from Month 0 (100%) through Month 24.
+5. **Churned:** Cohort matrix displaying the raw number of lost customers per acquisition cohort over time.
+6. **Churned %:** Cohort matrix showing the cumulative churn percentage per cohort across Months 0–24.
+7. **Churned Rate Trend:** Line chart illustrating the overall churn rate progression by months since the first transaction.
 
 ## 💡 Key Insights
 * **First-Month Drop-Off:** Across all cohorts, average retention drops to **23%** in Month 1 (an average **77% churn rate**).
